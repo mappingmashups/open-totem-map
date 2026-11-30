@@ -26,6 +26,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.8974444,
+          58.8960038
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "survey:date": "2024-08-06",
+        "tourism": "artwork",
+        "wikidata": "Q137188203",
+        "@id": "node/87935363",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           1.5877545,
           42.5690931
         ]
@@ -7800,6 +7818,31 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.8355318,
+          49.2826746
+        ]
+      },
+      "properties": {
+        "artist_name": "Damian George;Jonas Jones",
+        "artwork_type": "totem_pole",
+        "culture": "q̓ic̓əy̓ (Katzie First Nation)",
+        "direction": "270",
+        "material": "wood",
+        "name": "Sí7la – Grandmother",
+        "name:en": "Grandmother",
+        "start_date": "2025-09",
+        "totem_pole": "house_post",
+        "tourism": "artwork",
+        "website": "https://www.portmoody.ca/arts-culture-and-heritage/shoreline-trail-house-posts/",
+        "@id": "node/13237548619",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -0.4316297,
           51.3387091
         ]
@@ -9122,6 +9165,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.8505584,
+          49.2813082
+        ]
+      },
+      "properties": {
+        "artist_name": "Zachary George",
+        "artwork_type": "totem_pole",
+        "culture": "səlilwətaɬ (Tsleil-Waututh Nation)",
+        "direction": "310",
+        "material": "wood",
+        "name": "Grandmother's Prayer",
+        "name:en": "Grandmother's Prayer",
+        "totem_pole": "house_post",
+        "tourism": "artwork",
+        "website": "https://www.portmoody.ca/arts-culture-and-heritage/shoreline-trail-house-posts/",
+        "@id": "node/13854426367",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.6522249,
           48.3761211
         ]
@@ -9592,6 +9659,55 @@
         "start_date": "2009-06",
         "tourism": "artwork",
         "@id": "node/14184824174",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8467879,
+          49.2899355
+        ]
+      },
+      "properties": {
+        "artist_name": "Brent Sparrow",
+        "artwork_type": "totem_pole",
+        "culture": "xʷməθkʷəy̓əm (Musqueam First Nation)",
+        "direction": "170",
+        "material": "wood",
+        "name": "Our First Ancestors",
+        "name:en": "Our First Ancestors",
+        "start_date": "May 2026",
+        "totem_pole": "house_post",
+        "tourism": "artwork",
+        "website": "https://www.portmoody.ca/arts-culture-and-heritage/shoreline-trail-house-posts/",
+        "@id": "node/14209771281",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.8465082,
+          49.27974
+        ]
+      },
+      "properties": {
+        "artist_name": "Brandon Gabriel;Jonas Bije;Lekeyton;PMES Community",
+        "artwork_type": "totem_pole",
+        "culture": "kʷikʷəƛ̓əm (Kwikwetlem First Nation)",
+        "direction": "45",
+        "material": "wood",
+        "name": "Spirit of Kwikwetlem",
+        "name:en": "Spirit of Kwikwetlem",
+        "start_date": "2026-05",
+        "tourism": "artwork",
+        "website": "https://www.portmoody.ca/arts-culture-and-heritage/shoreline-trail-house-posts/",
+        "@id": "node/14209771284",
         "@type": "node"
       }
     },
