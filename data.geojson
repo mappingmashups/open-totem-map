@@ -10045,6 +10045,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.1054852,
+          51.5477684
+        ]
+      },
+      "properties": {
+        "artist_name": "Leonard Springer",
+        "artwork_type": "totem_pole",
+        "inscription": "L. Springer\nLeijpark 1937 1939",
+        "name": "Gedenknaald Leonard Springer",
+        "tourism": "artwork",
+        "@id": "node/14442535295",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -122.8184749,
           44.5641024
         ]
