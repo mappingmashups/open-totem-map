@@ -1767,6 +1767,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.3757449,
+          48.4258888
+        ]
+      },
+      "properties": {
+        "artist_name": "Richard Krentz & 11 other carvers/artists",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "The Spirit of Lekwammen \"The Land of the Winds\"",
+        "tourism": "artwork",
+        "@id": "node/4409072538",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.396551,
           48.6447904
         ]
@@ -10056,6 +10075,22 @@
         "name": "Gedenknaald Leonard Springer",
         "tourism": "artwork",
         "@id": "node/14442535295",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.375702,
+          48.4259364
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "tourism": "artwork",
+        "@id": "node/14448069837",
         "@type": "node"
       }
     },
