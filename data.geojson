@@ -1747,6 +1747,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.3783062,
+          48.4325874
+        ]
+      },
+      "properties": {
+        "artist_name": "Charles Elliott",
+        "artwork_type": "totem_pole",
+        "name": "Water Keepers' Pole",
+        "tourism": "artwork",
+        "@id": "node/4409054110",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.3692349,
           48.4208142
         ]
@@ -10091,6 +10109,76 @@
         "artwork_type": "totem_pole",
         "tourism": "artwork",
         "@id": "node/14448069837",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6848441,
+          49.129053
+        ]
+      },
+      "properties": {
+        "artist_name": "E`yies`lek (Claude “Rocky” LaRock)",
+        "artwork_subject": "grandmother",
+        "artwork_type": "totem_pole",
+        "culture": "Sts’ailes",
+        "direction": "90",
+        "material": "wood",
+        "painted": "no",
+        "start_date": "2014",
+        "surface": "unpainted",
+        "totem_pole": "welcome_figure",
+        "tourism": "artwork",
+        "website": "https://www.surrey.ca/arts-culture/public-art/permanent-public-art-collection/welcome-figures",
+        "@id": "node/14453596740",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6848458,
+          49.1290021
+        ]
+      },
+      "properties": {
+        "artist_name": "E`yies`lek (Claude “Rocky” LaRock)",
+        "artwork_subject": "eagle",
+        "artwork_type": "totem_pole",
+        "culture": "Sts’ailes",
+        "direction": "90",
+        "material": "wood",
+        "painted": "no",
+        "start_date": "2014",
+        "surface": "unpainted",
+        "totem_pole": "welcome_figure",
+        "tourism": "artwork",
+        "website": "https://www.surrey.ca/arts-culture/public-art/permanent-public-art-collection/welcome-figures",
+        "@id": "node/14453596741",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.5406674,
+          33.8522712
+        ]
+      },
+      "properties": {
+        "artwork_type": "installation",
+        "description": "Donated by the Hunt Family \n\nPresented to Palm Springs by the Department of Travel Industry Government of British Columbia on behalf of the Sister City, Victoria.",
+        "name": "Indian Totem Pole",
+        "tourism": "artwork",
+        "@id": "node/14456793709",
         "@type": "node"
       }
     },
