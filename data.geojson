@@ -1765,6 +1765,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.3662443,
+          48.4284786
+        ]
+      },
+      "properties": {
+        "artist_name": "Butch and Clarence Dick",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "\"Two Brothers\" Spirit Poles",
+        "totem_pole": "spirit_pole",
+        "tourism": "artwork",
+        "@id": "node/4409072144",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.3692349,
           48.4208142
         ]
