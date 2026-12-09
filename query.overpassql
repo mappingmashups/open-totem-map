@@ -5,7 +5,7 @@ nwr["sculpture_type"="totem_pole"];
 nwr["man_made"="totem_pole"];
 nwr["monument"="totem_pole"];
 nwr["culture"="totem pole"];
-nwr["name"~"Totem Pole",i];
+nwr["name"~"Totem Pole",i][!"highway"];
 nwr["description"~"Totem Pole",i];
 );
 out center meta;
