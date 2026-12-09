@@ -2707,6 +2707,33 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.366596,
+          48.4198442
+        ]
+      },
+      "properties": {
+        "artist_name": "Sean Whonnock, Jonathan Henderson",
+        "artwork_type": "totem_pole",
+        "culture": "Kwakwaka’wakw",
+        "description": "It is dedicated to the Coast Salish people on whose ancestral lands Thunderbird Park is located, and honours the Hunt and Whonnock (Wanukw) families of the Kwakwaka’wakw carvers.",
+        "image": "https://royalbcmuseum.bc.ca/exhibits/tbird-park/html/present/ex10/images/ex10fpl.jpg",
+        "material": "wood",
+        "name": "Kwakwaka'wakw Honouring Pole, 1999",
+        "note": "Thunderbird, Gideon Whonnock, Grey Whale, The face in the Blowhole portrays Jonathan Henderson.",
+        "start_date": "1999",
+        "totem_pole": "honouring_pole",
+        "tourism": "artwork",
+        "website": "https://royalbcmuseum.bc.ca/exhibits/tbird-park/html/present/ex10/ex10.htm",
+        "wikimedia_commons": "File:Totem_RMBC_1.jpg",
+        "@id": "node/6269840703",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.9676762,
           49.1576135
         ]
