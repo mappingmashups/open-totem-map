@@ -1844,6 +1844,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.4117234,
+          48.6805912
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "direction": "70",
+        "material": "wood",
+        "painted": "yes",
+        "surface": "painted",
+        "tourism": "artwork",
+        "@id": "node/4409086224",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -75.6929693,
           45.4267978
         ]
