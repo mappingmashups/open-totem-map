@@ -1,10 +1,12 @@
 # OpenTotemMap
 
-Forked from https://github.com/watmildon/microcosm by @almccon.
+Forked from https://github.com/watmildon/microcosm by [Alan McConchie](https://github.com/almccon/).
 
 A GeoJSON extract of totem poles from OpenStreetMap, updated daily.
 
-Original README follows:
+For more information about mapping totem poles in [OpenStreetMap](https://openstreetmap.org), see the [OSM Wiki proposal](https://wiki.openstreetmap.org/wiki/Proposal:Totem_pole).
+
+Original README from Microcosm follows:
 
 
 # Microcosm
