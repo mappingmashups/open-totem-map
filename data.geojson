@@ -1824,6 +1824,188 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.3661547,
+          48.4224552
+        ]
+      },
+      "properties": {
+        "artist:wikidata": "Q630854",
+        "artwork_type": "totem_pole",
+        "material": "red_cedar",
+        "painted": "yes",
+        "start_date": "~1970s",
+        "surface": "painted",
+        "tourism": "artwork",
+        "@id": "node/4409072551",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3667134,
+          48.4225314
+        ]
+      },
+      "properties": {
+        "artist:wikidata": "Q630854",
+        "artwork_type": "totem_pole",
+        "material": "red_cedar",
+        "painted": "yes",
+        "start_date": "~1970s",
+        "surface": "painted",
+        "tourism": "artwork",
+        "@id": "node/4409072552",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3665523,
+          48.4229411
+        ]
+      },
+      "properties": {
+        "artist:wikidata": "Q630854",
+        "artwork_type": "totem_pole",
+        "material": "red_cedar",
+        "painted": "yes",
+        "start_date": "~1970s",
+        "surface": "painted",
+        "tourism": "artwork",
+        "@id": "node/4409072553",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.36639,
+          48.4232571
+        ]
+      },
+      "properties": {
+        "artist:wikidata": "Q630854",
+        "artwork_type": "totem_pole",
+        "material": "red_cedar",
+        "painted": "yes",
+        "start_date": "~1970s",
+        "surface": "painted",
+        "tourism": "artwork",
+        "@id": "node/4409072554",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3112251,
+          48.4639982
+        ]
+      },
+      "properties": {
+        "artist_name": "Doug LaFortune",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "Coast Salish Man Welcome Post",
+        "totem_pole": "welcome_figure",
+        "tourism": "artwork",
+        "@id": "node/4409074501",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3112251,
+          48.4639173
+        ]
+      },
+      "properties": {
+        "artist_name": "Doug LaFortune",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "Coast Salish Woman Welcome Post",
+        "totem_pole": "welcome_figure",
+        "tourism": "artwork",
+        "@id": "node/4409074502",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3113611,
+          48.4628799
+        ]
+      },
+      "properties": {
+        "artist_name": "Charles Elliott",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "Creation Story Pole",
+        "totem_pole": "story_pole",
+        "tourism": "artwork",
+        "@id": "node/4409074504",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3125066,
+          48.4628871
+        ]
+      },
+      "properties": {
+        "artist_name": "Henry Hunt and Tony Hunt",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "Eagle on the Decayed Pole",
+        "tourism": "artwork",
+        "@id": "node/4409074505",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.3124684,
+          48.4628889
+        ]
+      },
+      "properties": {
+        "artist_name": "Henry Hunt and Tony Hunt",
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "name": "The Raven Soaring",
+        "tourism": "artwork",
+        "@id": "node/4409074507",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.396551,
           48.6447904
         ]
@@ -10230,6 +10412,181 @@
         "start_date": "1968",
         "tourism": "artwork",
         "@id": "node/14456793709",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.0632785,
+          49.2849541
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "tourism": "artwork",
+        "@id": "node/14488892058",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8812844,
+          50.5860912
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871127",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8812986,
+          50.5862716
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871128",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8817403,
+          50.5870244
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871129",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8816106,
+          50.5868508
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871130",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8814503,
+          50.586662
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871131",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.8812833,
+          50.5864266
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871132",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.881388,
+          50.5857072
+        ]
+      },
+      "properties": {
+        "man_made": "totem_pole",
+        "@id": "node/14489871133",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.2168693,
+          52.0988032
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "note": "Location approximated from satellite imagery and imprecise geolocation of Wikimedia Commons photos",
+        "tourism": "artwork",
+        "wikimedia_commons": "File:Skeena-Queen_Charlotte_E,_BC,_Canada_-_panoramio.jpg",
+        "@id": "node/14491015001",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.2167902,
+          52.0987372
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "note": "Location approximated from satellite imagery and imprecise geolocation of Wikimedia Commons photos",
+        "tourism": "artwork",
+        "wikimedia_commons": "File:Skeena-Queen_Charlotte_E,_BC,_Canada_-_panoramio.jpg",
+        "@id": "node/14491015002",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.2167223,
+          52.0986538
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "note": "Location approximated from satellite imagery and imprecise geolocation of Wikimedia Commons photos",
+        "tourism": "artwork",
+        "wikimedia_commons": "File:Skeena-Queen_Charlotte_E,_BC,_Canada_-_panoramio.jpg",
+        "@id": "node/14491015003",
         "@type": "node"
       }
     },
