@@ -233,13 +233,18 @@
         ]
       },
       "properties": {
+        "artist:wikidata": "Q1795063",
+        "artwork_type": "totem_pole",
+        "culture": "Kwakiutl",
         "height": "39",
         "historic": "monument",
         "inscription": "This tablet in memory of the British Columbia Indians who gave their lives in the world wars 1914·1918-1939·1945 was erected by the B.C. Indian Arts & Welfare Society",
         "memorial": "plaque",
         "monument": "totem_pole",
         "name": "Beacon Hill Park Story Pole",
+        "tourism": "artwork",
         "website": "https://www.fbhp.ca/Totem-Pole",
+        "wikimedia_commons": "File:Victoria_Beacon_Hill_Park_Story_Pole_general_view.jpg",
         "@id": "node/1588853551",
         "@type": "node"
       }
