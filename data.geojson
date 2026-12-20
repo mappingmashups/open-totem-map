@@ -2011,6 +2011,29 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -123.3101691,
+          48.4615167
+        ]
+      },
+      "properties": {
+        "artist_name": "Floyd Tyee Joseph",
+        "artwork_type": "totem_pole",
+        "culture": "Sḵwx̱ wú7mesh",
+        "end_date": "~2020s",
+        "material": "wood",
+        "ruins:tourism": "artwork",
+        "start_date": "1995",
+        "totem_pole": "welcome_figure",
+        "wikimedia_commons": "File:University_of_Victoria_Engineering_Lab_Wing.jpg",
+        "@id": "node/4409074508",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.396551,
           48.6447904
         ]
