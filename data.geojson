@@ -11365,8 +11365,6 @@
       },
       "properties": {
         "climbing": "crag",
-        "climbing:grade:yds_class:max": "5.12d",
-        "climbing:grade:yds_class:min": "5.12d",
         "name": "Totem Pole Area",
         "site": "climbing",
         "sport": "climbing",
