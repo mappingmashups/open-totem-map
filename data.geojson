@@ -3529,7 +3529,9 @@
       },
       "properties": {
         "artwork_type": "totem_pole",
-        "tourism": "artwork",
+        "end_date": "2025",
+        "note": "Removal reference: https://southbend-wa.gov/wp-content/uploads/2025/06/Projects_Update_2025.pdf",
+        "remove:tourism": "artwork",
         "@id": "node/7903216530",
         "@type": "node"
       }
@@ -8214,6 +8216,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.9034911,
+          47.0135639
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "concrete",
+        "tourism": "artwork",
+        "@id": "node/13267774882",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9037476,
+          47.0136304
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "concrete",
+        "tourism": "artwork",
+        "@id": "node/13267774883",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -125.2464135,
           50.0358578
         ]
@@ -10631,6 +10667,74 @@
         "artwork_type": "totem_pole",
         "tourism": "artwork",
         "@id": "node/14510843850",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.288277,
+          47.3439208
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "tourism": "artwork",
+        "@id": "node/14521956900",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2950388,
+          47.3470958
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "tourism": "artwork",
+        "@id": "node/14521957250",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2914401,
+          47.3480079
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "tourism": "artwork",
+        "@id": "node/14521957251",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.2760133,
+          47.3052074
+        ]
+      },
+      "properties": {
+        "access": "restricted",
+        "artwork_type": "totem_pole",
+        "note": "Tribal access only",
+        "start_date": "2013",
+        "tourism": "artwork",
+        "wikimedia_commons": "File:Detail_1562.jpg",
+        "@id": "node/14521979522",
         "@type": "node"
       }
     },
