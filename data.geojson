@@ -8216,40 +8216,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.9034911,
-          47.0135639
-        ]
-      },
-      "properties": {
-        "artwork_type": "totem_pole",
-        "material": "concrete",
-        "tourism": "artwork",
-        "@id": "node/13267774882",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.9037476,
-          47.0136304
-        ]
-      },
-      "properties": {
-        "artwork_type": "totem_pole",
-        "material": "concrete",
-        "tourism": "artwork",
-        "@id": "node/13267774883",
-        "@type": "node"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -125.2464135,
           50.0358578
         ]
@@ -10735,6 +10701,86 @@
         "tourism": "artwork",
         "wikimedia_commons": "File:Detail_1562.jpg",
         "@id": "node/14521979522",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9037735,
+          47.0136257
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "concrete",
+        "start_date": "1938-09-28",
+        "tourism": "artwork",
+        "website": "https://www.si.edu/object/totem-poles-capitol-boulevard-bridge-sculpture%3Asiris_ari_333881",
+        "wikimedia_commons": "File:Capital_Boulevard_Crossing_01.jpg",
+        "@id": "node/14525847906",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9034777,
+          47.0135509
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "concrete",
+        "start_date": "1938-09-28",
+        "tourism": "artwork",
+        "website": "https://www.si.edu/object/totem-poles-capitol-boulevard-bridge-sculpture%3Asiris_ari_333881",
+        "wikimedia_commons": "File:Capital_Boulevard_Crossing_01.jpg",
+        "@id": "node/14525847907",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9020158,
+          47.0160461
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "concrete",
+        "start_date": "1938-09-28",
+        "tourism": "artwork",
+        "website": "https://www.si.edu/object/totem-poles-capitol-boulevard-bridge-sculpture%3Asiris_ari_333881",
+        "wikimedia_commons": "File:Capital_Boulevard_Crossing_01.jpg",
+        "@id": "node/14525847908",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.9016854,
+          47.0159163
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "concrete",
+        "start_date": "1938-09-28",
+        "tourism": "artwork",
+        "website": "https://www.si.edu/object/totem-poles-capitol-boulevard-bridge-sculpture%3Asiris_ari_333881",
+        "wikimedia_commons": "File:Capital_Boulevard_Crossing_01.jpg",
+        "@id": "node/14525847909",
         "@type": "node"
       }
     },
