@@ -615,6 +615,22 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -122.6830426,
+          45.4833955
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "tourism": "artwork",
+        "@id": "node/3124913057",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -135.3130376,
           57.0460906
         ]
@@ -5419,6 +5435,23 @@
         "wikidata": "Q138899364",
         "wikimedia_commons": "File:Centennial Totem Pole, Queens Park, New Westminster, British Columbia 01.jpg|thumb|The Centennial Totem Pole in Queens Park, New Westminster, British Columbia, by carved by Lloyd Wadhams Sr. and Bob Whonnock in 1967",
         "@id": "node/10122945656",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.7149777,
+          45.5100149
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "tourism": "artwork",
+        "@id": "node/10299693088",
         "@type": "node"
       }
     },
