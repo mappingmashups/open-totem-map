@@ -64,7 +64,7 @@ These settings can be adjusted via **GitHub repository variables** (Settings > S
 `data.geojson` is a standard [GeoJSON](https://geojson.org/) FeatureCollection. Each OSM element becomes a Feature with:
 
 - **Geometry**: Point, LineString, Polygon, MultiPolygon, or MultiLineString depending on the element type and tags
-- **Properties**: all OSM tags, plus `@id` (e.g., `node/12345`) and `@type` (`node`, `way`, or `relation`)
+- **Properties**: all OSM tags, plus `@id` (e.g., `node/12345`) and `@type` (`node`, `way`, or `relation`). If the query outputs metadata (e.g. `out center meta;`), also `@user`, `@timestamp` and `@version` from the most recent edit
 
 ## Using the data
 

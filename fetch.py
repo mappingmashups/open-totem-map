@@ -386,6 +386,10 @@ def element_to_feature(element):
     properties = dict(tags)
     properties["@id"] = f"{elem_type}/{elem_id}"
     properties["@type"] = elem_type
+    # Last-edit metadata, present only when the query uses "out meta"
+    for key in ("user", "timestamp", "version"):
+        if key in element:
+            properties[f"@{key}"] = element[key]
 
     geometry = None
 
