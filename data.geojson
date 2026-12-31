@@ -5448,8 +5448,11 @@
         ]
       },
       "properties": {
+        "artist_name": "Chief Don \"Lelooska\" Smith",
         "artwork_type": "totem_pole",
         "material": "wood",
+        "name": "Centennial Totem Pole",
+        "start_date": "1960",
         "tourism": "artwork",
         "@id": "node/10299693088",
         "@type": "node"
@@ -9488,6 +9491,28 @@
         "material": "wood",
         "tourism": "artwork",
         "@id": "node/13800170587",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2837522,
+          47.6628554
+        ]
+      },
+      "properties": {
+        "artist_name": "Shaun Peterson",
+        "artwork_type": "totem_pole",
+        "direction": "190",
+        "name": "Story Pole",
+        "start_date": "2021",
+        "surface": "painted",
+        "totem_pole": "story_pole",
+        "tourism": "artwork",
+        "@id": "node/13838864945",
         "@type": "node"
       }
     },
