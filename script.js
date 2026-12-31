@@ -29,9 +29,13 @@ function createFeatureCollection(features) {
     };
 }
 
+// Last-edit metadata saved in data.geojson but not shown in popups
+const HIDDEN_PROPERTIES = ['@user', '@timestamp', '@version'];
+
 function formatProperties(properties) {
     let html = '';
     for (const [key, value] of Object.entries(properties)) {
+        if (HIDDEN_PROPERTIES.includes(key)) continue;
         let displayValue = value;
         if (typeof value === 'string' && (value.startsWith('http://') || value.startsWith('https://'))) {
             displayValue = `<a href="${value}" target="_blank">${value}</a>`;

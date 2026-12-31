@@ -1,0 +1,11 @@
+{
+  "name": "open-totem-map-animation",
+  "private": true,
+  "scripts": {
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.2.0",
+    "playwright": "^1.63.0"
+  }
+}
