@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>OpenTotemMap growth animation</title>
+    <link rel="stylesheet" href="node_modules/maplibre-gl/dist/maplibre-gl.css">
+    <style>
+      body { margin: 0; background: #fff; font-family: sans-serif; color: #111; }
+      #map, #dots { position: absolute; left: 0; top: 0; width: 850px; height: 720px; }
+      #dots { z-index: 1; }
+      #attribution { position: absolute; right: 430px; bottom: 0; z-index: 2; background: rgba(255, 255, 255, .8); font-size: 11px; padding: 3px 7px; color: #333; }
+      #side { position: absolute; left: 850px; top: 0; width: 430px; height: 720px; box-sizing: border-box; padding: 24px 26px; background: #fff; border-left: 1px solid #ddd; z-index: 3; }
+      #title { font-size: 20px; font-weight: 700; }
+      #date { font-size: 17px; color: #444; margin-top: 12px; }
+      #headline { font-size: 58px; font-weight: 700; line-height: 1.1; }
+      #label, #scope { font-size: 14px; color: #444; }
+      #scope { margin-top: 3px; display: none; }
+      #chart { position: absolute; left: 0; top: 192px; width: 430px; height: 350px; }
+      #table { position: absolute; left: 26px; bottom: 44px; width: 378px; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+      #table td, #table th { padding: 4px 0; text-align: right; }
+      #table td:first-child { text-align: left; }
+      #table th { font-weight: 400; font-size: 12px; color: #555; }
+      .swatch { width: 12px; height: 12px; box-sizing: border-box; border: 1px solid #333; border-radius: 50%; display: inline-block; margin-right: 8px; }
+      #note { position: absolute; left: 26px; bottom: 18px; font-size: 12px; color: #555; }
+    </style>
+  </head>
+  <body>
+    <div id="map"></div>
+    <canvas id="dots" width="1700" height="1440"></canvas>
+    <div id="attribution">OpenFreeMap © OpenMapTiles Data from OpenStreetMap</div>
+    <div id="side">
+      <div id="title">OpenTotemMap</div>
+      <div id="date"></div>
+      <div id="headline"></div>
+      <div id="label"></div>
+      <div id="scope">Salish Sea and western Washington</div>
+      <canvas id="chart" width="860" height="700"></canvas>
+      <table id="table"></table>
+      <div id="note"></div>
+    </div>
+    <script src="node_modules/maplibre-gl/dist/maplibre-gl.js"></script>
+    <script src="anim.js"></script>
+  </body>
+</html>
