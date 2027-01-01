@@ -3547,7 +3547,7 @@
         "artwork_type": "totem_pole",
         "end_date": "2025",
         "note": "Removal reference: https://southbend-wa.gov/wp-content/uploads/2025/06/Projects_Update_2025.pdf",
-        "remove:tourism": "artwork",
+        "removed:tourism": "artwork",
         "@id": "node/7903216530",
         "@type": "node"
       }
