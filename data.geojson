@@ -10863,6 +10863,23 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.4571977,
+          55.9206532
+        ]
+      },
+      "properties": {
+        "artwork_type": "totem_pole",
+        "material": "wood",
+        "tourism": "artwork",
+        "@id": "node/14539346921",
+        "@type": "node"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -123.8034009,
           46.9695541
         ]
